@@ -45,7 +45,7 @@ app.use(express_1.default.urlencoded({ extended: true }));
 app.use((0, cookie_parser_1.default)());
 // define a route handler for the default home page
 app.get('/', (req, res) => {
-    res.send('Hello, TypeScript Express!');
+    res.send('Hello, TypeScript Express! And Server Updates!!!');
 });
 // define a route handler for the images endpoint
 app.get('/api/images/:name', (req, res) => __awaiter(void 0, void 0, void 0, function* () {
